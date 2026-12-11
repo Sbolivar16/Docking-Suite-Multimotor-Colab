@@ -1,66 +1,66 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520" font-family="Arial, Helvetica, sans-serif">
   <rect x="0" y="0" width="1120" height="520" rx="16" fill="#f8fafc"/>
-  <text x="32" y="42" fill="#0f172a" font-size="20" font-weight="800">Pasos 4–5 · Preparación por pH (PROPKA3/PDB2PQR), Aguas Puente y Sitios Ortostérico/Alostérico</text>
+  <text x="32" y="42" fill="#0f172a" font-size="20" font-weight="800">Steps 4–5 · pH-Dependent Prep (PROPKA3/PDB2PQR), Bridging Waters &amp; Orthosteric/Allosteric Sites</text>
 
   <!-- Left Card: pH Protonation -->
   <rect x="30" y="62" width="515" height="430" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
-  <text x="52" y="94" fill="#0f2d29" font-size="16" font-weight="700">⚗️ Titulación Dependiente del pH (PDBFixer + PROPKA3)</text>
-  <text x="52" y="124" fill="#334155" font-size="12.5" font-weight="700">pH de trabajo seleccionado:</text>
-  <rect x="230" y="114" width="230" height="8" rx="4" fill="#e2e8f0"/>
-  <rect x="230" y="114" width="122" height="8" rx="4" fill="#206359"/>
-  <circle cx="352" cy="118" r="8" fill="#cc623c"/>
+  <text x="52" y="94" fill="#0f2d29" font-size="16" font-weight="700">⚗️ pH-Dependent Titration (PDBFixer + PROPKA3)</text>
+  <text x="52" y="124" fill="#334155" font-size="12.5" font-weight="700">Selected working pH:</text>
+  <rect x="210" y="114" width="248" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="210" y="114" width="130" height="8" rx="4" fill="#206359"/>
+  <circle cx="340" cy="118" r="8" fill="#cc623c"/>
   <rect x="470" y="106" width="52" height="24" rx="6" fill="#0f2d29"/>
   <text x="485" y="122" fill="#ffffff" font-size="12" font-weight="700">7.4</text>
 
   <!-- Table header -->
   <rect x="52" y="148" width="470" height="30" rx="6" fill="#0f2d29"/>
-  <text x="68" y="168" fill="#ffffff" font-size="12" font-weight="700">Cadena : Residuo</text>
+  <text x="68" y="168" fill="#ffffff" font-size="12" font-weight="700">Chain : Residue</text>
   <text x="220" y="168" fill="#ffffff" font-size="12" font-weight="700">pKa (PROPKA)</text>
-  <text x="355" y="168" fill="#ffffff" font-size="12" font-weight="700">Estado Protonado</text>
+  <text x="355" y="168" fill="#ffffff" font-size="12" font-weight="700">Assigned State</text>
 
   <rect x="52" y="182" width="470" height="30" fill="#f8fafc"/>
   <text x="68" y="201" fill="#0f172a" font-size="12">A : HIS 835</text>
   <text x="235" y="201" fill="#334155" font-size="12">6.42</text>
-  <rect x="355" y="187" width="120" height="20" rx="10" fill="#dcfce7"/>
-  <text x="368" y="201" fill="#15803d" font-size="11" font-weight="700">HIE (neutro Nε)</text>
+  <rect x="355" y="187" width="128" height="20" rx="10" fill="#dcfce7"/>
+  <text x="366" y="201" fill="#15803d" font-size="11" font-weight="700">HIE (neutral Nε)</text>
 
   <rect x="52" y="214" width="470" height="30" fill="#ffffff"/>
   <text x="68" y="233" fill="#0f172a" font-size="12">A : HIS 773</text>
   <text x="235" y="233" fill="#334155" font-size="12">7.85</text>
-  <rect x="355" y="219" width="125" height="20" rx="10" fill="#fef3c7"/>
-  <text x="366" y="233" fill="#b45309" font-size="11" font-weight="700">HIP (catiónico +1)</text>
+  <rect x="355" y="219" width="128" height="20" rx="10" fill="#fef3c7"/>
+  <text x="366" y="233" fill="#b45309" font-size="11" font-weight="700">HIP (cationic +1)</text>
 
   <rect x="52" y="246" width="470" height="30" fill="#f8fafc"/>
   <text x="68" y="265" fill="#0f172a" font-size="12">A : ASP 855 (DFG)</text>
   <text x="235" y="265" fill="#334155" font-size="12">4.15</text>
-  <rect x="355" y="251" width="120" height="20" rx="10" fill="#dbeafe"/>
-  <text x="368" y="265" fill="#1d4ed8" font-size="11" font-weight="700">ASP (aniónico -1)</text>
+  <rect x="355" y="251" width="128" height="20" rx="10" fill="#dbeafe"/>
+  <text x="368" y="265" fill="#1d4ed8" font-size="11" font-weight="700">ASP (anionic -1)</text>
 
   <rect x="52" y="278" width="470" height="30" fill="#ffffff"/>
   <text x="68" y="297" fill="#0f172a" font-size="12">A : GLU 762</text>
   <text x="235" y="297" fill="#334155" font-size="12">4.60</text>
-  <rect x="355" y="283" width="120" height="20" rx="10" fill="#dbeafe"/>
-  <text x="368" y="297" fill="#1d4ed8" font-size="11" font-weight="700">GLU (aniónico -1)</text>
+  <rect x="355" y="283" width="128" height="20" rx="10" fill="#dbeafe"/>
+  <text x="368" y="297" fill="#1d4ed8" font-size="11" font-weight="700">GLU (anionic -1)</text>
 
   <!-- Export formats -->
-  <text x="52" y="340" fill="#0f2d29" font-size="13.5" font-weight="700">📦 Formatos exportados para los 8 motores:</text>
-  <rect x="52" y="354" width="108" height="30" rx="8" fill="#ecfdf5" stroke="#206359"/>
-  <text x="66" y="374" fill="#206359" font-size="12" font-weight="700">.pdbqt (Meeko)</text>
-  <rect x="170" y="354" width="95" height="30" rx="8" fill="#ecfdf5" stroke="#206359"/>
-  <text x="184" y="374" fill="#206359" font-size="12" font-weight="700">.mol2 (Gasteiger)</text>
-  <rect x="275" y="354" width="80" height="30" rx="8" fill="#ecfdf5" stroke="#206359"/>
-  <text x="292" y="374" fill="#206359" font-size="12" font-weight="700">.pqr</text>
-  <rect x="365" y="354" width="80" height="30" rx="8" fill="#ecfdf5" stroke="#206359"/>
-  <text x="382" y="374" fill="#206359" font-size="12" font-weight="700">.pdb</text>
+  <text x="52" y="340" fill="#0f2d29" font-size="13.5" font-weight="700">📦 Exported receptor formats across all 8 engines:</text>
+  <rect x="52" y="354" width="110" height="30" rx="8" fill="#ecfdf5" stroke="#206359"/>
+  <text x="64" y="374" fill="#206359" font-size="11.5" font-weight="700">.pdbqt (Meeko)</text>
+  <rect x="170" y="354" width="122" height="30" rx="8" fill="#ecfdf5" stroke="#206359"/>
+  <text x="180" y="374" fill="#206359" font-size="11.5" font-weight="700">.mol2 (Gasteiger)</text>
+  <rect x="300" y="354" width="74" height="30" rx="8" fill="#ecfdf5" stroke="#206359"/>
+  <text x="322" y="374" fill="#206359" font-size="11.5" font-weight="700">.pqr</text>
+  <rect x="382" y="354" width="74" height="30" rx="8" fill="#ecfdf5" stroke="#206359"/>
+  <text x="404" y="374" fill="#206359" font-size="11.5" font-weight="700">.pdb</text>
 
   <rect x="52" y="404" width="470" height="68" rx="10" fill="#f0f9ff" stroke="#38bdf8"/>
-  <text x="68" y="428" fill="#0369a1" font-size="12.5" font-weight="700">💧 Aguas Puente Detectadas (≤ 3.5 Å ligando y proteína)</text>
-  <text x="68" y="449" fill="#0f172a" font-size="12">☑ Conservar A:HOH:1004 (2.78 Å Lig · 2.84 Å THR854:OG1)</text>
-  <text x="68" y="465" fill="#0f172a" font-size="12">☐ Omitir A:HOH:1029 (3.42 Å Lig · 3.48 Å GLY796:O)</text>
+  <text x="68" y="428" fill="#0369a1" font-size="12.5" font-weight="700">💧 Detected Bridging Waters (≤ 3.5 Å to ligand &amp; protein)</text>
+  <text x="68" y="449" fill="#0f172a" font-size="12">☑ Retain A:HOH:1004 (2.78 Å Lig · 2.84 Å THR854:OG1)</text>
+  <text x="68" y="465" fill="#0f172a" font-size="12">☐ Omit A:HOH:1029 (3.42 Å Lig · 3.48 Å GLY796:O)</text>
 
   <!-- Right Card: PocketVina Orthosteric vs Allosteric -->
   <rect x="565" y="62" width="525" height="430" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
-  <text x="588" y="94" fill="#0f2d29" font-size="16" font-weight="700">🎯 Detección Ciega: PocketVina / P2Rank + fpocket</text>
+  <text x="588" y="94" fill="#0f2d29" font-size="16" font-weight="700">🎯 Blind Pocket Discovery: PocketVina / P2Rank + fpocket</text>
 
   <!-- 3D-like Protein Pocket Diagram -->
   <rect x="588" y="112" width="480" height="225" rx="12" fill="#0f172a"/>
@@ -82,23 +82,23 @@
 
   <!-- Pocket Selector Table -->
   <rect x="588" y="352" width="480" height="28" rx="6" fill="#0f2d29"/>
-  <text x="600" y="370" fill="#ffffff" font-size="11.5" font-weight="700">Sitio</text>
-  <text x="715" y="370" fill="#ffffff" font-size="11.5" font-weight="700">Clasificación</text>
+  <text x="600" y="370" fill="#ffffff" font-size="11.5" font-weight="700">Pocket</text>
+  <text x="715" y="370" fill="#ffffff" font-size="11.5" font-weight="700">Classification</text>
   <text x="875" y="370" fill="#ffffff" font-size="11.5" font-weight="700">Druggability</text>
-  <text x="980" y="370" fill="#ffffff" font-size="11.5" font-weight="700">Volumen</text>
+  <text x="980" y="370" fill="#ffffff" font-size="11.5" font-weight="700">Volume</text>
 
   <rect x="588" y="384" width="480" height="30" fill="#fdf2ee"/>
   <text x="600" y="403" fill="#cc623c" font-size="11.5" font-weight="700">● Orthosteric_1</text>
-  <text x="715" y="403" fill="#0f172a" font-size="11.5">Candidato Ortostérico</text>
+  <text x="715" y="403" fill="#0f172a" font-size="11.5">Orthosteric Candidate</text>
   <text x="895" y="403" fill="#0f172a" font-size="11.5" font-weight="700">0.91</text>
   <text x="980" y="403" fill="#0f172a" font-size="11.5">842 Å³</text>
 
   <rect x="588" y="416" width="480" height="30" fill="#f0f9ff"/>
   <text x="600" y="435" fill="#0284c7" font-size="11.5" font-weight="700">○ Allosteric_2</text>
-  <text x="715" y="435" fill="#0f172a" font-size="11.5">Candidato Alostérico</text>
+  <text x="715" y="435" fill="#0f172a" font-size="11.5">Allosteric Candidate</text>
   <text x="895" y="435" fill="#0f172a" font-size="11.5" font-weight="700">0.64</text>
   <text x="980" y="435" fill="#0f172a" font-size="11.5">415 Å³</text>
 
-  <rect x="588" y="454" width="260" height="26" rx="6" fill="#206359"/>
-  <text x="604" y="471" fill="#ffffff" font-size="11.5" font-weight="700">🎯 Usar Orthosteric_1 para Docking</text>
+  <rect x="588" y="454" width="250" height="26" rx="6" fill="#206359"/>
+  <text x="604" y="471" fill="#ffffff" font-size="11.5" font-weight="700">🎯 Select Orthosteric_1 for Docking</text>
 </svg>
