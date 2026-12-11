@@ -8,6 +8,22 @@ Suite interactiva de **Docking Molecular Multimotor, Validación y Reporte Estru
 
 ---
 
+## 🖼️ Capturas Visuales del Flujo en Google Colab
+
+### 1. Bienvenida Interactiva, Selector de Idioma y Guía Animada
+![Hero y flujo interactivo](assets/01_hero_y_flujo_interactivo.svg)
+
+### 2. Preparación Dependiente del pH (PROPKA3/PDB2PQR), Aguas Puente y Sitios Ortostérico vs. Alostérico
+![Preparación por pH y detección de sitios](assets/02_preparacion_ph_y_sitios.svg)
+
+### 3. Semáforo RMSD, Validación DUD-E (ROC / BEDROC / EF) y Gráfico Top-N con Estructuras 2D
+![RMSD, ROC/BEDROC y Top-N con estructuras 2D](assets/03_rmsd_roc_y_top10_2d.svg)
+
+### 4. Docking Flexible, Animación Exportable, BindView 2D/3D y Protocolo Metodológico
+![Docking flexible, animación y BindView](assets/04_docking_flexible_animacion_y_bindview.svg)
+
+---
+
 ## ✨ Características principales
 
 1. **Interfaz Trilingüe (`ES` / `EN` / `PT`) + Guía Animada:** Explicación visual interactiva del acoplamiento molecular y flujo paso a paso.

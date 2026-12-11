@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <linearGradient id="bgHero" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2d29"/>
+      <stop offset="55%" stop-color="#1b4d45"/>
+      <stop offset="100%" stop-color="#245c53"/>
+    </linearGradient>
+    <radialGradient id="pocketGlow" cx="55%" cy="55%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0b1f1c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1120" height="560" rx="18" fill="#f1f5f9"/>
+  <!-- Colab Cell Header Mockup -->
+  <rect x="20" y="16" width="1080" height="36" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <circle cx="44" cy="34" r="10" fill="#206359"/>
+  <polygon points="41,29 50,34 41,39" fill="#ffffff"/>
+  <text x="64" y="39" fill="#0f172a" font-size="13" font-weight="700">1. Idioma (ES / EN / PT) &amp; Guía Visual Animada de Docking Molecular</text>
+  <rect x="920" y="23" width="165" height="22" rx="11" fill="#e2e8f0"/>
+  <text x="936" y="38" fill="#0f2d29" font-size="11" font-weight="700">IDIOMA: es (Español) ▾</text>
+
+  <!-- Main Hero Card -->
+  <rect x="20" y="64" width="1080" height="476" rx="16" fill="url(#bgHero)"/>
+  <text x="50" y="106" fill="#ffffff" font-size="24" font-weight="800">¿Qué es el Docking Molecular y qué hace este cuaderno?</text>
+  <text x="50" y="132" fill="#d1fae5" font-size="13.5">Simulación computacional para predecir cómo un ligando encaja en el bolsillo proteico, estimar ΔG y mapear interacciones.</text>
+
+  <!-- Left Animated Pocket Stage -->
+  <rect x="50" y="156" width="520" height="300" rx="14" fill="#0b1f1c" stroke="#336b61" stroke-width="1.5"/>
+  <circle cx="315" cy="306" r="112" fill="url(#pocketGlow)"/>
+  <path d="M 160 205 C 235 172, 395 178, 458 235 C 500 278, 490 368, 428 408 C 345 438, 222 426, 178 378 C 216 364, 240 342, 242 308 C 242 272, 214 252, 172 246 Z"
+        fill="#1e4d46" stroke="#5eead4" stroke-width="2.5"/>
+  <!-- Flex Residue -->
+  <path d="M 392 242 L 368 266 L 356 292" stroke="#fbbf24" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle cx="356" cy="292" r="6" fill="#fbbf24"/>
+  <text x="376" y="234" fill="#fde68a" font-size="12" font-weight="700">Flex Res (Induced Fit)</text>
+  <!-- Bridging Water -->
+  <circle cx="354" cy="360" r="9" fill="#38bdf8"/>
+  <text x="370" y="365" fill="#bae6fd" font-size="12" font-weight="700">H₂O puente</text>
+  <!-- H-bond dashed lines -->
+  <line x1="316" y1="296" x2="352" y2="293" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="6,5"/>
+  <line x1="308" y1="334" x2="346" y2="355" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="6,5"/>
+  <line x1="254" y1="310" x2="234" y2="310" stroke="#34d399" stroke-width="2.5" stroke-dasharray="6,5"/>
+  <!-- Ligand -->
+  <polygon points="274,292 302,276 330,292 330,324 302,340 274,324" fill="#cc623c" stroke="#fed7aa" stroke-width="2.5"/>
+  <line x1="330" y1="292" x2="348" y2="280" stroke="#fed7aa" stroke-width="2.8"/>
+  <circle cx="351" cy="278" r="6" fill="#ef4444"/>
+  <line x1="274" y1="324" x2="256" y2="335" stroke="#fed7aa" stroke-width="2.8"/>
+  <circle cx="253" cy="337" r="6" fill="#3b82f6"/>
+  <text x="285" y="313" fill="#ffffff" font-size="12" font-weight="800">LIG</text>
+
+  <text x="72" y="182" fill="#99f6e4" font-size="13" font-weight="700">ΔG = E_vdW + E_elec + E_hbond + E_desolv − TΔS</text>
+  <text x="72" y="438" fill="#cbd5e1" font-size="11.5">1. Muestreo conformacional → 2. Ajuste inducido → 3. Scoring y RMSD</text>
+
+  <!-- Right Interactive Tabs Panel -->
+  <rect x="595" y="156" width="475" height="300" rx="14" fill="#102925" stroke="#336b61"/>
+  <rect x="615" y="174" width="98" height="28" rx="7" fill="#cc623c"/>
+  <text x="626" y="192" fill="#ffffff" font-size="11" font-weight="700">1. Proteína &amp; pH</text>
+  <rect x="720" y="174" width="96" height="28" rx="7" fill="#1e4d46"/>
+  <text x="731" y="192" fill="#d1fae5" font-size="11" font-weight="600">2. Sitio &amp; H₂O</text>
+  <rect x="823" y="174" width="114" height="28" rx="7" fill="#1e4d46"/>
+  <text x="833" y="192" fill="#d1fae5" font-size="11" font-weight="600">3. Ligandos/ROC</text>
+  <rect x="944" y="174" width="108" height="28" rx="7" fill="#1e4d46"/>
+  <text x="954" y="192" fill="#d1fae5" font-size="11" font-weight="600">4. BindView 3D</text>
+
+  <rect x="615" y="216" width="437" height="175" rx="10" fill="#0b1f1c"/>
+  <text x="632" y="244" fill="#5eead4" font-size="13" font-weight="700">Flujo Completo Paso a Paso (13 Celdas Interactivas)</text>
+  <text x="632" y="270" fill="#e2e8f0" font-size="12">• Proteína: PDB propio, código RCSB, AlphaFold DB o FASTA (Boltz-2 / ESMFold)</text>
+  <text x="632" y="294" fill="#e2e8f0" font-size="12">• Rigor químico: PDBFixer + titulación PROPKA3/PDB2PQR al pH elegido</text>
+  <text x="632" y="318" fill="#e2e8f0" font-size="12">• Sitio activo: Co-cristal + aguas puente o PocketVina (Ortostérico/Alostérico)</text>
+  <text x="632" y="342" fill="#e2e8f0" font-size="12">• 8 Motores: Uni-Dock, AutoDock-GPU, QuickVina, RxDock, PLANTS, DOCK6, DL</text>
+  <text x="632" y="366" fill="#e2e8f0" font-size="12">• Reporte: RMSD, Top-N 2D, Flex + GIF/MP4, BindView y Protocolo + BibTeX</text>
+
+  <!-- Bottom Badges -->
+  <rect x="615" y="406" width="82" height="26" rx="13" fill="#1e4d46"/>
+  <text x="628" y="423" fill="#ffffff" font-size="11" font-weight="700">ES | EN | PT</text>
+  <rect x="707" y="406" width="118" height="26" rx="13" fill="#1e4d46"/>
+  <text x="719" y="423" fill="#ffffff" font-size="11" font-weight="700">PROPKA3 + Meeko</text>
+  <rect x="835" y="406" width="104" height="26" rx="13" fill="#1e4d46"/>
+  <text x="847" y="423" fill="#ffffff" font-size="11" font-weight="700">ROC &amp; BEDROC</text>
+  <rect x="949" y="406" width="103" height="26" rx="13" fill="#1e4d46"/>
+  <text x="962" y="423" fill="#ffffff" font-size="11" font-weight="700">BindView 2D/3D</text>
+
+  <text x="50" y="510" fill="#99f6e4" font-size="12">Suite_Docking_Multimotor_BindView_Colab.ipynb · github.com/Sbolivar16/Docking-Suite-Multimotor-Colab</text>
+</svg>

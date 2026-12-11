@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" width="1120" height="640" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="1120" height="640" rx="16" fill="#ffffff"/>
+  <text x="28" y="38" fill="#0f172a" font-size="20" font-weight="800">Pasos 7–9 · Semáforo RMSD, Validación ROC / BEDROC y Gráfico Top-N con Estructuras 2D</text>
+
+  <!-- RMSD Cards -->
+  <rect x="28" y="54" width="338" height="62" rx="10" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="44" y="77" fill="#0f172a" font-size="12.5" font-weight="700">Uni-Dock (vina) · Re-docking</text>
+  <rect x="44" y="84" width="195" height="22" rx="11" fill="#dcfce7"/>
+  <text x="56" y="99" fill="#15803d" font-size="11.5" font-weight="700">● 1.18 Å · Óptima (&lt; 2.0 Å)</text>
+
+  <rect x="384" y="54" width="338" height="62" rx="10" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="400" y="77" fill="#0f172a" font-size="12.5" font-weight="700">QuickVina 2 · Re-docking</text>
+  <rect x="400" y="84" width="225" height="22" rx="11" fill="#fef3c7"/>
+  <text x="412" y="99" fill="#b45309" font-size="11.5" font-weight="700">● 2.34 Å · Aceptable (2.0 – 3.0 Å)</text>
+
+  <rect x="740" y="54" width="350" height="62" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="756" y="77" fill="#0f172a" font-size="12.5" font-weight="700">Modo Ciego Sin Optimizar</text>
+  <rect x="756" y="84" width="205" height="22" rx="11" fill="#fee2e2"/>
+  <text x="768" y="99" fill="#b91c1c" font-size="11.5" font-weight="700">● 4.12 Å · Inexacta (&gt; 3.0 Å)</text>
+
+  <!-- Left Panel: Top-N Chart matching user's reference style -->
+  <rect x="28" y="132" width="640" height="486" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="48" y="164" fill="#0f172a" font-size="17" font-weight="800">Top 5 de compuestos · Uni-Dock (Vina)</text>
+  <rect x="48" y="178" width="14" height="14" rx="3" fill="#206359"/>
+  <text x="68" y="190" fill="#334155" font-size="11.5">Compuestos evaluados</text>
+  <rect x="220" y="178" width="14" height="14" rx="3" fill="#cc623c"/>
+  <text x="240" y="190" fill="#334155" font-size="11.5">Control co-cristalizado (referencia)</text>
+
+  <!-- Vertical dashed reference line -->
+  <line x1="598" y1="205" x2="598" y2="600" stroke="#cc623c" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="598" y="199" fill="#cc623c" font-size="11" font-weight="700" text-anchor="middle">referencia -8.59</text>
+
+  <!-- Row 0: Reference -->
+  <rect x="48" y="212" width="112" height="68" rx="10" fill="#fffaf8" stroke="#cc623c" stroke-width="2"/>
+  <polygon points="78,246 90,236 105,236 117,246 117,258 105,268 90,268 78,258" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="117,246 130,236 144,246 144,258 130,268 117,258" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+  <text x="176" y="232" fill="#0f172a" font-size="12" font-weight="700">ref. COCRISTALIZADO · control</text>
+  <rect x="176" y="240" width="422" height="28" rx="7" fill="#cc623c"/>
+  <text x="606" y="259" fill="#0f172a" font-size="13" font-weight="800">-8.59</text>
+
+  <!-- Row 1 -->
+  <rect x="48" y="290" width="112" height="68" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <polygon points="80,324 94,313 110,313 124,324 124,337 110,348 94,348 80,337" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="124" y1="324" x2="142" y2="314" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="176" y="310" fill="#0f172a" font-size="12" font-weight="700">1. Gefitinib_analog_6C</text>
+  <rect x="176" y="318" width="384" height="28" rx="7" fill="#206359"/>
+  <text x="568" y="337" fill="#0f172a" font-size="13" font-weight="800">-7.82</text>
+
+  <!-- Row 2 -->
+  <rect x="48" y="368" width="112" height="68" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <polygon points="82,402 96,391 112,391 126,402 126,415 112,426 96,426 82,415" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <circle cx="136" cy="396" r="5" fill="none" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="176" y="388" fill="#0f172a" font-size="12" font-weight="700">2. Afatinib_core_6D</text>
+  <rect x="176" y="396" width="375" height="28" rx="7" fill="#206359"/>
+  <text x="559" y="415" fill="#0f172a" font-size="13" font-weight="800">-7.64</text>
+
+  <!-- Row 3 -->
+  <rect x="48" y="446" width="112" height="68" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <polygon points="82,480 96,469 112,469 126,480 126,493 112,504 96,504 82,493" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="126" y1="480" x2="142" y2="480" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="176" y="466" fill="#0f172a" font-size="12" font-weight="700">3. Erlotinib_deriv_6F</text>
+  <rect x="176" y="474" width="362" height="28" rx="7" fill="#206359"/>
+  <text x="546" y="493" fill="#0f172a" font-size="13" font-weight="800">-7.37</text>
+
+  <!-- Row 4 -->
+  <rect x="48" y="524" width="112" height="68" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <polygon points="82,558 96,547 112,547 126,558 126,571 112,582 96,582 82,571" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="176" y="544" fill="#0f172a" font-size="12" font-weight="700">4. Vandetanib_6E</text>
+  <rect x="176" y="552" width="358" height="28" rx="7" fill="#206359"/>
+  <text x="542" y="571" fill="#0f172a" font-size="13" font-weight="800">-7.33</text>
+
+  <!-- Right Panel: ROC + BEDROC + EF -->
+  <rect x="688" y="132" width="402" height="486" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="708" y="164" fill="#0f172a" font-size="16" font-weight="800">Validación DUD-E: ROC &amp; BEDROC</text>
+
+  <!-- ROC Plot Box -->
+  <rect x="716" y="182" width="346" height="245" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <line x1="746" y1="398" x2="1038" y2="398" stroke="#475569" stroke-width="1.5"/>
+  <line x1="746" y1="205" x2="746" y2="398" stroke="#475569" stroke-width="1.5"/>
+  <line x1="746" y1="398" x2="1038" y2="205" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <!-- Uni-Dock ROC -->
+  <polyline points="746,398 756,300 778,242 825,216 920,208 1038,205" fill="none" stroke="#206359" stroke-width="3"/>
+  <!-- QuickVina ROC -->
+  <polyline points="746,398 770,322 812,268 880,235 965,216 1038,205" fill="none" stroke="#cc623c" stroke-width="2.5"/>
+  <text x="848" y="418" fill="#334155" font-size="11">False Positive Rate (1 − Esp.)</text>
+  <text x="732" y="305" fill="#334155" font-size="11" transform="rotate(-90 732 305)" text-anchor="middle">True Positive Rate</text>
+
+  <rect x="820" y="330" width="225" height="54" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <line x1="830" y1="347" x2="852" y2="347" stroke="#206359" stroke-width="3"/>
+  <text x="858" y="351" fill="#0f172a" font-size="10.5" font-weight="700">Uni-Dock (AUC=0.91 | BEDROC=0.84)</text>
+  <line x1="830" y1="369" x2="852" y2="369" stroke="#cc623c" stroke-width="2.5"/>
+  <text x="858" y="373" fill="#0f172a" font-size="10.5" font-weight="700">QuickVina (AUC=0.83 | BEDROC=0.71)</text>
+
+  <!-- Early Recognition Metrics Table -->
+  <text x="716" y="458" fill="#0f2d29" font-size="13.5" font-weight="700">Métricas Early Recognition (Paso 7):</text>
+  <rect x="716" y="470" width="346" height="28" rx="6" fill="#0f2d29"/>
+  <text x="728" y="488" fill="#ffffff" font-size="11" font-weight="700">Motor</text>
+  <text x="820" y="488" fill="#ffffff" font-size="11" font-weight="700">ROC-AUC</text>
+  <text x="895" y="488" fill="#ffffff" font-size="11" font-weight="700">BEDROC</text>
+  <text x="975" y="488" fill="#ffffff" font-size="11" font-weight="700">EF 1% / 5%</text>
+
+  <rect x="716" y="502" width="346" height="30" fill="#ffffff"/>
+  <text x="728" y="521" fill="#206359" font-size="11.5" font-weight="700">Uni-Dock</text>
+  <text x="832" y="521" fill="#0f172a" font-size="11.5">0.912</text>
+  <text x="905" y="521" fill="#0f172a" font-size="11.5">0.841</text>
+  <text x="978" y="521" fill="#0f172a" font-size="11.5">18.4 / 9.2</text>
+
+  <rect x="716" y="534" width="346" height="30" fill="#f1f5f9"/>
+  <text x="728" y="553" fill="#cc623c" font-size="11.5" font-weight="700">QuickVina 2</text>
+  <text x="832" y="553" fill="#0f172a" font-size="11.5">0.834</text>
+  <text x="905" y="553" fill="#0f172a" font-size="11.5">0.710</text>
+  <text x="978" y="553" fill="#0f172a" font-size="11.5">12.1 / 7.4</text>
+
+  <text x="716" y="592" fill="#475569" font-size="10.5">Decoys emparejados (MW, LogP, Carga, Tanimoto ≤ 0.35)</text>
+</svg>
