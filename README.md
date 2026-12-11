@@ -1,6 +1,7 @@
 # 🧬 Docking-Suite-Multimotor-Colab
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sbolivar16/Docking-Suite-Multimotor-Colab/blob/main/Suite_Docking_Multimotor_BindView_Colab.ipynb)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25094350.svg)](https://doi.org/10.5281/zenodo.25094350)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Languages](https://img.shields.io/badge/Languages-ES%20%7C%20EN%20%7C%20PT-206359)](#)
 
@@ -62,4 +63,17 @@ Haz clic en el botón **Open in Colab** arriba y ejecuta las celdas en orden del
 ---
 
 ## 📖 Cómo citar este cuaderno
-Si utilizas este cuaderno en tu investigación, por favor cita este repositorio/DOI de Zenodo (consulta [`CITATION.cff`](CITATION.cff)) junto con los programas específicos que hayas activado en tu protocolo (el propio cuaderno genera tu `references.bib` personalizado en el Paso 13).
+Si utilizas este cuaderno en tu investigación, por favor cita este repositorio mediante su DOI oficial de Zenodo (`10.5281/zenodo.25094350`) junto con los programas específicos que hayas activado en tu protocolo (el propio cuaderno genera tu `references.bib` personalizado en el Paso 13):
+
+```bibtex
+@software{bolivar_avila_2026_25094350,
+  author       = {Bolívar Ávila, Santiago},
+  title        = {{Docking-Suite-Multimotor-Colab: Interactive Multi-Engine Molecular Docking, Validation, Flexible Induced-Fit \& BindView Pipeline}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.25094350},
+  url          = {https://doi.org/10.5281/zenodo.25094350}
+}
+```

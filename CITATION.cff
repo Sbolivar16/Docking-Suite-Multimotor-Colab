@@ -3,6 +3,7 @@ message: "If you use this software or Colab workflow, please cite it as below."
 type: software
 title: "Docking-Suite-Multimotor-Colab: Interactive Multi-Engine Molecular Docking, Validation, Flexible Induced-Fit & BindView Pipeline"
 version: "1.0.0"
+doi: "10.5281/zenodo.25094350"
 date-released: "2026-12-11"
 authors:
   - family-names: "Bolívar Ávila"
