@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or Colab workflow, please cite it as below."
+type: software
+title: "Docking-Suite-Multimotor-Colab: Interactive Multi-Engine Molecular Docking, Validation, Flexible Induced-Fit & BindView Pipeline"
+version: "1.0.0"
+date-released: "2026-12-11"
+authors:
+  - family-names: "Bolívar Ávila"
+    given-names: "Santiago"
+repository-code: "https://github.com/Sbolivar16/Docking-Suite-Multimotor-Colab"
+url: "https://github.com/Sbolivar16/Docking-Suite-Multimotor-Colab"
+license: "MIT"
+keywords:
+  - molecular-docking
+  - google-colab
+  - virtual-screening
+  - unidock
+  - autodock-gpu
+  - pocketvina
+  - bindview
+  - meeko
+  - drug-discovery
+  - bioinformatics

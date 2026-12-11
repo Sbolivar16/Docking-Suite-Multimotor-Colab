@@ -1,0 +1,25 @@
+{
+  "title": "Docking-Suite-Multimotor-Colab: Interactive Multi-Engine Molecular Docking, Validation, Flexible Induced-Fit & BindView Pipeline",
+  "description": "Trilingual (ES/EN/PT) interactive Google Colab notebook integrating protein structure retrieval/prediction (RCSB PDB, AlphaFold DB, Boltz-2, ESMFold), pH-dependent preparation (PDBFixer, PROPKA3/PDB2PQR, Meeko), active-site and bridging-water/orthosteric-allosteric pocket detection (PocketVina/P2Rank, fpocket), DUD-E style decoy benchmarking (ROC-AUC, BEDROC, EF), multi-engine rigid and flexible docking (Uni-Dock, AutoDock-GPU, QuickVina, RxDock, PLANTS, DOCK6, DynamicBind, SurfDock), exportable flexible-docking animations, BindView 2D/3D interaction reporting, and automated Materials & Methods + BibTeX generation.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Bolívar Ávila, Santiago",
+      "affiliation": "Independent / GitHub @Sbolivar16"
+    }
+  ],
+  "keywords": [
+    "molecular docking",
+    "Google Colab",
+    "virtual screening",
+    "Uni-Dock",
+    "AutoDock-GPU",
+    "PocketVina",
+    "BindView",
+    "Meeko",
+    "chemoinformatics",
+    "structural bioinformatics"
+  ]
+}
